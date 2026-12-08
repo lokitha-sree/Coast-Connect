@@ -1,36 +1,61 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+﻿# Coast Connect 🌊
 
-## Getting Started
+**Technology for safer and smarter fishing communities.**
 
-First, run the development server:
+## About
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+Coast Connect is a web-based hackathon prototype designed to support fishermen and coastal communities through accessible digital tools.
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Problem
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+Fishermen face challenges such as:
+- Limited access to ocean and weather information.
+- Time and fuel wasted searching for fishing opportunities.
+- Difficulty finding government support schemes.
+- Limited direct access to fish buyers.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## Features
 
-## Learn More
+1. Ocean Advisories – Ocean alerts and safety information.
+2. Fishing Zones – Fishing zone information.
+3. AI Assistant – Conversational assistance interface.
+4. Government Schemes – Information about support programmes.
+5. Fish Marketplace – Connect fishermen with potential buyers.
+6. Trip & Family Safety – Fishing trip and family safety support.
+7. Marine Magnetic Compass – Device orientation support with demo mode.
 
-To learn more about Next.js, take a look at the following resources:
+## Technology Stack
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+- Next.js
+- React
+- TypeScript
+- Tailwind CSS
+- Lucide React
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## Run Locally
 
-## Deploy on Vercel
+1. Clone this repository.
+2. Open the project folder.
+3. Install dependencies using `npm install`.
+4. Start the development server using `npm run dev`.
+5. Open http://localhost:3000.
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## Production Build
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Run `npm run build` to create an optimized production build.
+
+## Project Status
+
+This is a hackathon prototype. Some features are demonstrations and require backend services, external data sources, and API integrations for complete functionality.
+
+## Future Scope
+
+- Real-time ocean and weather data.
+- Multilingual AI assistance.
+- Government scheme eligibility support.
+- Fisherman-to-buyer marketplace.
+- Safety notifications and trip tracking.
+
+---
+
+**Coast Connect – Supporting fishermen through technology.**
